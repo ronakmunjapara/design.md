@@ -1,0 +1,35 @@
+{
+  "name": "design-md-extractor",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Extract design tokens from any website and generate DESIGN.md / SKILL.md files for AI coding agents.",
+  "author": "Ronak Munjapara (https://github.com/RonakMunjapara)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RonakMunjapara/Designmdchromeextension.git"
+  },
+  "homepage": "https://github.com/RonakMunjapara/Designmdchromeextension/tree/main/webapp",
+  "bugs": {
+    "url": "https://github.com/RonakMunjapara/Designmdchromeextension/issues"
+  },
+  "keywords": [
+    "design-tokens", "design-system", "DESIGN.md", "SKILL.md",
+    "color-palette", "typography", "css-scraper", "nextjs",
+    "puppeteer", "ai-coding", "design-system-generator"
+  ],
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "postinstall": "node scripts/ensure-browser.js"
+  },
+  "dependencies": {
+    "@sparticuz/chromium": "^149.0.0",
+    "next": "^14.2.0",
+    "puppeteer-core": "^22.0.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0"
+  }
+}
